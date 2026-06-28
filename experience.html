@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience - Insyirah Website</title>
+    <link rel="shortcut icon" type="image/jpg" href="bunga.png" />
+
+    <style>
+        /* Gaya Utama Halaman - Latar belakang meliputi seluruh skrin */
+        body {
+            margin: 0;
+            font-family: font-style;
+            background-image: url('background.webp');
+            background-size: cover; 
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+            min-height: 100vh;
+        }
+
+        /* Latar Belakang Navigasi Atas */
+        .header-bg {
+            width: 100%;
+            text-align: center;
+            padding: 40px 20px 20px 20px;
+            box-sizing: border-box;
+        }
+
+        /* MENU NAVIGASI */
+        #menu {
+            text-align: center; 
+            margin-bottom: 20px;
+            box-sizing: border-box;
+            width: 100%;
+        }
+
+        #menu a {
+            color: forestgreen;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            background-color: rgba(255, 255, 255, 0.9); 
+            padding: 8px 16px;
+            border: 2px solid #d5ebae; 
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.2s ease;
+            margin: 0 5px;
+            display: inline-block;
+        }
+
+        #menu a:hover {
+            color: white;
+            background-color: forestgreen; 
+            border-color: forestgreen;     
+            transform: translateY(-3px);   
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* KOTAK KANDUNGAN UTAMA (MINIMALIST CONTAINER) */
+        .main-container {
+            background-color: rgba(255, 255, 255, 0.95); 
+            max-width: 1000px; 
+            width: 90%;
+            padding: 45px; 
+            border: 2px solid #d5ebae; 
+            border-radius: 20px; 
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+            box-sizing: border-box;
+            margin-bottom: 50px;
+            text-align: left;
+        }
+
+        .page-title {
+            color: forestgreen;
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 32px;
+            text-align: center;
+        }
+
+        /* SEGMENTASI BAHAGIAN */
+        .section-divider {
+            border-top: 2px dashed #d5ebae;
+            margin: 40px 0;
+        }
+
+        .section-title {
+            font-size: 26px;
+            color: forestgreen;
+            margin-top: 0;
+            margin-bottom: 5px;
+        }
+
+        .section-subtitle {
+            color: #666;
+            margin-top: 0;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        /* SUSUNAN GARIS MASA (TIMELINE) UNTUK EXPERIENCE & EDUCATION */
+        .timeline {
+            border-left: 3px solid #d5ebae;
+            padding-left: 25px;
+            margin-left: 15px;
+            position: relative;
+        }
+
+        .timeline-item {
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Titik Bulat Garis Masa */
+        .timeline-dot {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background-color: forestgreen;
+            border: 3px solid #ffffff;
+            border-radius: 50%;
+            left: -34px;
+            top: 5px;
+            box-shadow: 0 0 0 3px #eef7de;
+        }
+
+        .timeline-date {
+            background-color: #eef7de;
+            color: #3b5435;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .timeline-item h3 {
+            color: #333;
+            margin: 10px 0 2px 0;
+            font-size: 18px;
+        }
+
+        .timeline-institution {
+            color: forestgreen;
+            font-weight: bold;
+            margin: 0 0 8px 0;
+            font-size: 14px;
+            font-style: italic;
+        }
+
+        .timeline-item p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0;
+            text-align: justify;
+        }
+
+        /* SUSUNAN BAHAGIAN SKILLS */
+        .box-wrapper {
+            display: flex;
+            gap: 20px; 
+            justify-content: space-between;
+            margin-top: 15px;
+        }
+
+        .card-box {
+            flex: 1; 
+            background-color: #ffffff;
+            border: 2px solid #d5ebae; 
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            text-align: center;
+        }
+
+        .card-box:hover {
+            transform: translateY(-5px); 
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+            border-color: forestgreen;
+        }
+
+        .card-box h3 {
+            color: #333;
+            margin: 5px 0;
+            font-size: 18px;
+        }
+
+        .card-box p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        /* Progress Bar di dalam Kotak Skills */
+        .progress-bar {
+            background-color: #eef7de;
+            border-radius: 10px;
+            width: 100%;
+            height: 8px;
+            overflow: hidden;
+            margin-top: 15px;
+        }
+
+        .progress-fill {
+            background-color: forestgreen;
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        /* INTERACTIVE FLIP CARD STYLES */
+        .flip-container {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-top: 25px;
+            perspective: 1000px; /* Memberi efek kedalaman 3D */
+        }
+
+        .flip-card {
+            flex: 1;
+            min-width: 260px;
+            height: 200px;
+            cursor: pointer;
+        }
+
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .flip-card:hover .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .flip-front, .flip-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 15px;
+            border: 2px solid #d5ebae;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .flip-front {
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        .flip-back {
+            background-color: #eef7de;
+            color: #3b5435;
+            transform: rotateY(180deg);
+        }
+
+        /* Responsif untuk Telefon Pintar */
+        @media (max-width: 768px) {
+            .box-wrapper, .flip-container {
+                flex-direction: column;
+            }
+            .main-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Menu Navigasi Atas -->
+    <div class="header-bg">
+        <div id="menu">
+            <a href="index.html">HOME</a>
+            <a href="about me.html">ABOUT ME</a>
+            <a href="experience.html" style="background-color: forestgreen; color: white; border-color: forestgreen;">EXPERIENCE</a>
+            <a href="gallery.html">MY GALLERY</a>
+            <a href="contact details.html">CONTACT</a>
+        </div>
+    </div>
+
+    <!-- Kotak Utama Kandungan -->
+    <div class="main-container">
+        
+        <h1 class="page-title">EXPERIENCES FOR QUALIFICATIONS & SKILLS</h1>
+        <p style="color: #666; text-align: center; margin-bottom: 40px;">A brief summary of my work experience, academic background, and skills.</p>
+
+        <!-- ================= BAHAGIAN 1: WORK EXPERIENCE ================= -->
+        <div class="experience-section">
+            <h2 class="section-title">MY WORK EXPERIENCES</h2>
+            <p style="color: #666; margin: 0;">This is my work and internship experience.</p>
+
+            <div class="box-wrapper">
+                <!-- Kotak 1 -->
+                <div class="card-box">
+                    <h3>🏫🏪High School Cooperation </h3>
+                    <p>Working part-time at the cooperative to assist with the preparation and execution of work in printing and cleaning services.</p>
+                </div>
+
+                <!-- Kotak 2 -->
+                <div class="card-box">
+                    <h3> 📸Thinker' Studio(Internship)</h3>
+                    <p>Learn how to become proficient in using photographs, managing clients, and assisting with the preparation and execution of work in printing and cleaning services</p>
+                </div>
+
+                <!-- Kotak 3 -->
+                <div class="card-box">
+                    <h3>🗃️Majlis Perbandaran Selayang (Internship) </h3>
+                    <p>Isi kandungan atau penerangan singkat untuk kotak ketiga anda di sini.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Butang Navigasi Ke Bahagian Education -->
+        <div style="text-align: right; margin-top: 25px;">
+            <a href="#seconddivision" style="
+                display: inline-block;
+                color: forestgreen;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 16px;
+                background-color: rgba(213, 235, 174, 0.4);
+                padding: 10px 25px;
+                border: 2px solid #d5ebae;
+                border-radius: 20px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+                transition: all 0.2s ease;
+            " onmouseover="this.style.backgroundColor='forestgreen'; this.style.color='white'; this.style.borderColor='forestgreen';" 
+               onmouseout="this.style.backgroundColor='rgba(213, 235, 174, 0.4)'; this.style.color='forestgreen'; this.style.borderColor='#d5ebae';">
+               EDUCATION
+            </a>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <!-- ================= BAHAGIAN 2: EDUCATION ================= -->
+        <div id="seconddivision">
+            <div class="education-section">
+                <h2 class="section-title">MY EDUCATION HISTORY</h2>
+                <p class="section-subtitle">This is the academic education background throughout my studies.</p>
+                
+                <div class="timeline">
+                    <!-- Pendidikan 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span class="timeline-date">2024-now</span>
+                        <h3>Diploma in Information Management</h3>
+                        <div class="timeline-institution">Universiti Teknologi MARA (UiTM) Kampus Rembau</div>
+                        <p>Currently pursuing a diploma in Information Management with a main focus on records management structure.</p>
+                    </div>
+                    
+                    <!-- Pendidikan 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span class="timeline-date">2022-2023</span>
+                        <h3>Professional Cerification Fotography Technology</h3>
+                        <div class="timeline-institution">GIATMARA Titiwangsa, Kuala Lumpur</div>
+                         <p>Completed a photography technology skills certificate education and got excellent results and graduated.</p>
+                    </div>
+
+                    <!-- Pendidikan 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span class="timeline-date">2021</span>
+                        <h3>Sijil Pelajaran Malaysia (SPM)</h3>
+                        <div class="timeline-institution">Batang Kali Secondary High School, Hulu Selangor</div>
+                         <p>Completed secondary education with excellent results and actively participated in school association activities and arts and culture clubs (choir).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Butang Navigasi Ke Bahagian Skills -->
+        <div style="text-align: right; margin-top: 25px;">
+            <a href="#thirddivision" style="
+                display: inline-block;
+                color: forestgreen;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 16px;
+                background-color: rgba(213, 235, 174, 0.4);
+                padding: 10px 25px;
+                border: 2px solid #d5ebae;
+                border-radius: 20px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+                transition: all 0.2s ease;
+            " onmouseover="this.style.backgroundColor='forestgreen'; this.style.color='white'; this.style.borderColor='forestgreen';" 
+               onmouseout="this.style.backgroundColor='rgba(213, 235, 174, 0.4)'; this.style.color='forestgreen'; this.style.borderColor='#d5ebae';">
+               SKILLS
+            </a>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <!-- ================= BAHAGIAN 3: SKILLS (INTERACTIVE FLIP CARD) ================= -->
+        <div id="thirddivision"> 
+            <h2 class="section-title">MY PROFESSIONAL SKILLS</h2>
+            <p class="section-subtitle">Interactive skills (Please move mouse/click on box to see description).</p>
+            
+            <div class="flip-container">
+                <!-- Kad Kemahiran 1 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <h3>Web Development👩‍💻</h3>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 70%;"></div></div>
+                        </div>
+                        <div class="flip-back">
+                            <p>Proficient in HTML, CSS, basic JavaScript, basic MySQL and basic C++.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kad Kemahiran 2 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <h3>Information Management🗂️🗄️</h3>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="flip-back">
+                            <p>Focus on digital file management, information databases, records management, and cataloging processes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kad Kemahiran 3 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <h3>Digital Design 💻✨</h3>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="flip-back">
+                            <p>Proficient in basic graphic design using digital platforms such as Canva and Adobe Photoshop, Adobe Illustrator, CapCut, and Adobe Premiere Pro.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kad Kemahiran 4 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <h3>Soft Skills 🤝</h3>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="flip-back">
+                            <p>Communication Skills, Teamwork, Leadership, Problem-Solving, Time Management, Critical Thinking, Creativity and Organizational Skills.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kad Kemahiran 5 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-front">
+                            <h3>Language Skills 🌐</h3>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="flip-back">
+                            <p>Malay (Fluent), English (Intermediate), and Korea (Basic).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- Penutup .main-container -->
+
+          <!-- KOD BARU: TARIKH DI KIRI, COPYRIGHT DI KANAN (TANPA KOTAK) -->
+<div style="width: 100%; max-width: 1000px; margin-top: 20px; margin-bottom: 30px; padding: 0 10px; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    
+    <!-- Jam di sebelah kiri -->
+    <div id="live-clock" style="color: darkgreen; font-family: font-style; font-weight: bold; font-size: 14px; letter-spacing: 0.5px;">
+        Loading Date & Time...
+    </div>
+    
+    <!-- Copyright di sebelah kanan -->
+    <p style="margin: 0; color: darkgreen; font-family: font-style; font-weight: bold; font-size: 14px;">
+        &copy; 2026 Insyirah website.
+    </p>
+    
+</div>
+
+<!-- KEKALKAN SCRIPT DI BAWAH SEKALI SEBELUM TAG </body> -->
+<script>
+    function updateClock() {
+        const now = new Date();
+        const options = { 
+            weekday: 'long', 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric',
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit',
+            hour12: true 
+        };
+        document.getElementById('live-clock').innerText = now.toLocaleString('en-US', options);
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+</script>
+
+</body>
+</html>

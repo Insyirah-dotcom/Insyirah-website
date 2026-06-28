@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/jpg" href="bunga.png" />
+    <title>About Me - Insyirah website</title>
+
+<body>
+        <div class="header-bg">
+        <div id="menu">
+            <a href="index.html">HOME</a>
+            <a href="about me.html" style="background-color: forestgreen; color: white; border-color: forestgreen;">ABOUT ME</a>
+            <a href="experience.html">EXPERIENCE</a>
+            <a href="gallery.html">MY GALLERY</a>
+            <a href="contact details.html">CONTACT</a>
+        </div>
+    </div>
+</body>
+
+    <style>
+        body {
+    background-image: url('background.webp'); 
+    background-size: cover; 
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 40px 20px;
+   font-family: font-style;
+    display: flex;
+    flex-direction: column; /* Susun butang HOME di atas, kotak di bawah */
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* 1. KOTAK YANG TELAH DILEBARKAN */
+    .main-container {
+    background-color: rgba(255, 255, 255, 0.9); 
+    max-width: 1000px; /* Kita besarkan dari 700px ke 1000px supaya lagi lebar */
+    width: 100%;
+    padding: 40px; /* Tambah ruang kosong di dalam kotak biar nampak luas */
+    border: 4px solid #d5ebae; 
+    border-radius: 20px; 
+    margin-top: 0px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+    /* 2. GAYA BARU UNTUK BUTANG HOME DI LUAR BORDER */
+    #menu {
+    max-width: 1000px; /* Biar sama lebar dengan kotak di bawahnya */
+    width: 100%;
+    text-align: right;
+    margin-bottom: 35px; /* Jarak antara butang HOME dengan kotak border */
+    box-sizing: border-box;
+    padding-right: 35; /* Biar dia rehat ngam-ngam di penjuru kanan */
+    }
+
+    #menu a {
+            color: forestgreen;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            background-color: rgba(255, 255, 255, 0.9); 
+            padding: 8px 16px;
+            border: 2px solid #d5ebae; 
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.2s ease;
+            margin: 0 5px;
+            display: inline-block;
+        }
+    #menu a:hover {
+    color: white;
+    background-color: forestgreen; /* Tukar warna bila dihalakan tetikus */
+    border-color: forestgreen;
+       }
+
+    .btn-next-page:hover {
+            color: white;
+            background-color: forestgreen;
+            border-color: forestgreen;
+            transform: translateX(5px); /* Efek bergerak sikit ke kanan bila hover */
+        }
+
+    </style>
+</head>
+<body>
+<div class="main-container">
+    <h1 class="page-title" style="color: forestgreen; text-align: center;" >ABOUT ME</h1>
+        <p style="color: #666; text-align: center; margin-bottom: 40px;">This is all about me and my family.</p>
+
+    <div style="display: flex; align-items: flex-start; justify-content: center; gap: 40px; flex-wrap: wrap; margin-bottom: 50px;">
+                
+                <div style="width: 280px; background-color: #BBF2C4; padding: 12px 12px 50px 12px; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); transform: rotate(-2deg); box-sizing: border-box;">
+                    <img src="me.jpg" alt="Insyirah" style="width: 100%; height: auto; display: block;">
+                </div>
+
+                <div style="flex: 1; min-width: 300px; text-align: left; box-sizing: border-box;">
+                    <p style="font-size: 16px; color: #444; line-height: 1.8; text-align: justify; margin: 0;">
+                        My name is Insyirah Damanhuri and I am a student currently pursuing my studies 
+                        in Information Management at Universiti Teknologi Mara Negeri Sembilan, Campus Rembau.
+                        I am a hardworking, responsible person, and always strive to 
+                        achieve excellence in everything I do. I have an interest in technology and 
+                        design and enjoy learning new things.
+                    </p>
+
+                <h2 style="font-size: 20px; color: #36693F; margin-top: 10; margin-bottom: 20px;">MY BIODATA</h2>
+                <style>table, th, td {border:1px solid black;}</style>
+                <table style="width:90%">
+                <tr>
+                  <th>NAME</th>
+                  <td>INSYIRAH BINTI DAMANHURI</td>
+                </tr>
+                <tr>
+                  <th>NICKNAME</th>
+                  <td>IRA</td>
+                </tr>
+                <tr>
+                  <th>FROM</th>
+                  <td>BATANG KALI, SELANGOR</td>
+                </tr>
+                <tr>
+                  <th>EDUCATION</th>
+                  <td>UNIVERSITY TEKNOLOGI MARA, CAMPUS REMBAU</td>
+                </tr>
+                <tr>
+                  <th>AGE</th>
+                  <td>21 YEARS OLD</td>
+                </tr>
+                <tr>
+                  <th>HOBBY</th>
+                  <td>SINGING AND LISTENING TO MUSIC</td>
+                </tr>
+                </table>
+
+                <div style="text-align: right; width: 90%; margin-top: 25px;">
+                   <a href="#seconddivision" style="
+                   display: inline-block;
+                   color: forestgreen;
+                   text-decoration: none;
+                   font-weight: bold;
+                   font-size: 16px;
+                   background-color: rgba(213, 235, 174, 0.4);
+                   padding: 10px 25px;
+                   border: 2px solid #d5ebae;
+                   border-radius: 20px;
+                   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+                   transition: all 0.2s ease;
+                   " onmouseover="this.style.backgroundColor='forestgreen'; this.style.color='white'; this.style.borderColor='forestgreen';" 
+                     onmouseout="this.style.backgroundColor='rgba(213, 235, 174, 0.4)'; this.style.color='forestgreen'; this.style.borderColor='#d5ebae';">
+                   ABOUT FAMILY</a>
+                </div>
+                </div>
+
+    </div>
+
+</div>
+
+      <!-- KOTAK SECOND DIVISION (MY FAMILY) YANG TELAH DIUBAH KEDUDUKAN -->
+      <div id="seconddivision" class="main-container">
+      <h1 style="color: forestgreen; font-size: 30px;">MY FAMILY</h1>
+    
+      <div style="display: flex; align-items: flex-start; justify-content: center; gap: 40px; flex-wrap: wrap; margin-bottom: 50px;">
+        
+        <!-- 1. TEXT DI SEBELAH KIRI -->
+        <div style="flex: 1; min-width: 300px; text-align: left; box-sizing: border-box;">
+            <p style="font-size: 16px; color: #444; line-height: 1.8; text-align: justify; margin: 0;">
+                Family is the most important person in my life. I am very grateful to have a family that always gives love, support, and encouragement in every step I take. Introducing my family consisting of my father named Damanhuri and my mother named Siti Sharifah. They are people who sacrifice a lot and always support me in any situation. I also have 7 siblings including me namely Asrul, Amalina, Ashraf, Najwa, Danial, Insyirah (me), and Damia Qistina. Apart from that, I received 3 new family members namely brother-in-law Shah Riza, sister-in-law Anis and a cute niece named Puteri. Even though we have different personalities, we always help each other and love each other. I am very grateful to be blessed with a family that gives love, support, and encouragement for me to achieve my goals.
+            </p>
+        </div>
+
+        <!-- 2. GAMBAR DI SEBELAH KANAN -->
+        <div style="width: 280px; background-color: #FCD7F9; padding: 12px 12px 50px 12px; box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); transform: rotate(2deg); box-sizing: border-box;">
+            <img src="family.jpg" alt="Family" style="width: 100%; height: auto; display: block;">
+        </div>
+
+    </div>
+</div>
+
+      <!-- KOD BARU: TARIKH DI KIRI, COPYRIGHT DI KANAN (TANPA KOTAK) -->
+<div style="width: 100%; max-width: 1000px; margin-top: 20px; margin-bottom: 30px; padding: 0 10px; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    
+    <!-- Jam di sebelah kiri -->
+    <div id="live-clock" style="color: darkgreen; font-family: font-style; font-weight: bold; font-size: 14px; letter-spacing: 0.5px;">
+        Loading Date & Time...
+    </div>
+    
+    <!-- Copyright di sebelah kanan -->
+    <p style="margin: 100; color: darkgreen; font-family: font-style; font-weight: bold; font-size: 14px;">
+        &copy; 2026 Insyirah website.
+    </p>
+    
+</div>
+
+<!-- KEKALKAN SCRIPT DI BAWAH SEKALI SEBELUM TAG </body> -->
+<script>
+    function updateClock() {
+        const now = new Date();
+        const options = { 
+            weekday: 'long', 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric',
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit',
+            hour12: true 
+        };
+        document.getElementById('live-clock').innerText = now.toLocaleString('en-US', options);
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+</script>
+
+</body>
+</html>
+
+

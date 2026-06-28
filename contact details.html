@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Contact Details - Insyirah Website</title>
+    <link rel="shortcut icon" type="image/jpg" href="bunga.png" />
+
+    <style>
+        /* Gaya Utama Halaman - Latar belakang meliputi seluruh skrin */
+        body {
+            margin: 0;
+            font-family: font-style;
+            background-image: url('background.webp');
+            background-size: cover; 
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+            min-height: 100vh;
+        }
+
+        /* Latar Belakang Clover Lembut */
+        .header-bg {
+            background-image: url('background.WEBP');
+            background-size: cover; 
+            background-position: center;
+            background-attachment: fixed;
+            width: 100%;
+            text-align: center;
+            padding: 40px 20px;
+            box-sizing: border-box;
+        }
+
+        /* KONTENA UTAMA MENU (DI TENGAH) */
+        #menu {
+            text-align: center; 
+            margin-bottom: 20px;
+            box-sizing: border-box;
+            width: 100%;
+        }
+
+        #menu a {
+            color: forestgreen;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            background-color: rgba(255, 255, 255, 0.9); 
+            padding: 8px 16px;
+            border: 2px solid #d5ebae; 
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.2s ease;
+            margin: 0 5px;
+            display: inline-block;
+        }
+
+        #menu a:hover {
+            color: white;
+            background-color: forestgreen; 
+            border-color: forestgreen;     
+            transform: translateY(-3px);   
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* KOTAK KANDUNGAN UTAMA */
+        .main-container {
+            background-color: rgba(255, 255, 255, 0.9); 
+            max-width: 800px; 
+            width: 90%;
+            padding: 40px; 
+            border: 4px solid #d5ebae; 
+            border-radius: 20px; 
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+            box-sizing: border-box;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px; /* Jarak antara bahagian tajuk dan grid kad sahaja */
+        }
+
+        /* BAHAGIAN 1: IKON MEDIA SOSIAL */
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .social-card {
+            background-color: #ffffff;
+            padding: 20px;
+            border: 2px solid #d5ebae;
+            border-radius: 15px;
+            text-decoration: none;
+            color: forestgreen;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+        }
+
+        .social-card:hover {
+            transform: translateY(-5px);
+            background-color: #f4fbf0;
+            border-color: forestgreen;
+            box-shadow: 0 6px 15px rgba(76, 175, 80, 0.1);
+        }
+
+        .social-icon {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header-bg">
+        <div id="menu">
+            <a href="index.html">HOME</a>
+            <a href="about me.html">ABOUT ME</a>
+            <a href="experience.html">EXPERIENCE</a>
+            <a href="gallery.html">MY GALLERY</a>
+            <a href="contact details.html" style="background-color: forestgreen; color: white; border-color: forestgreen;">CONTACT</a>
+        </div>
+    </div>
+
+    <div class="main-container">
+        
+        <div style="text-align: center; display: flex; flex-direction: column; gap: 4px;">
+            <h1 style="color: forestgreen; font-size: 32px; font-weight: 700; margin: 0;">CONTACT DETAILS</h1>
+            <p style="color: #666; font-size: 14px; margin: 0;">✿ For any inquiries, please feel free to contact me using the information below. ✿</p>
+        </div>
+    
+        <div class="social-grid">
+            
+            <a href="mailto:iradamanhuri@gmail.com" class="social-card">
+                <div class="social-icon">✉️</div>
+                <div>Email</div>
+                <span style="font-size: 12px; font-weight: normal; color: darkgreen;">iradamanhuri@gmail.com</span>
+            </a>
+
+            <a href="https://www.instagram.com/iradamanhuri_?igsh=MXhyMTl1dDE3eDVtbg%3D%3D&utm_source=qr" target="_blank" class="social-card">
+                <div class="social-icon">📸</div>
+                <div>Instagram</div>
+                <span style="font-size: 12px; font-weight: normal; color: darkgreen;">@insyirah_</span>
+            </a>
+
+            <a href="https://t.me/iyraaadaman" target="_blank" class="social-card">
+                <div class="social-icon">💬</div>
+                <div>Telegram</div>
+                <span style="font-size: 12px; font-weight: normal; color: darkgreen;">Iyraaadaman</span>
+            </a>
+
+        </div>
+
+    </div>
+
+    <div style="width: 100%; max-width: 1000px; margin-top: 20px; margin-bottom: 30px; padding: 0 10px; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+        
+        <div id="live-clock" style="color: darkgreen; font-weight: bold; font-size: 14px; letter-spacing: 0.5px;">
+            Loading Date & Time...
+        </div>
+        
+        <p style="margin: 100px; color: darkgreen; font-weight: bold; font-size: 14px;">
+            &copy; 2026 Insyirah website.
+        </p>
+        
+    </div>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const options = { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true 
+            };
+            document.getElementById('live-clock').innerText = now.toLocaleString('en-US', options);
+        }
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+</body>
+</html>

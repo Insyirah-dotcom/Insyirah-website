@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Insyirah websites</title>
+    <link rel="shortcut icon" type="image/jpg" href="bunga.png" />
+
+    <style>
+        /* Gaya Utama Halaman */
+        body {
+            margin: 0;
+            padding: 10px; /* Jarak dari bucu skrin ke frame beralun */
+            font-family: font-style; 
+            background-color: #f4f9f4; /* Warna luar frame */
+            box-sizing: border-box;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* GAYA FRAME BERALUN TULEN (WAVY BORDER) - DAH DIMASUKKAN KOD SVG */
+        .page-frame {
+            flex: 1;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #f9fbf9;
+            box-sizing: border-box;
+            
+            /* Kod penting untuk melukis ombak beralun hijau pastel */
+            border: 16px solid transparent;
+            border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M0,10 Q5,0 10,10 T20,10 T30,10 T40,10 T50,10 T60,10 L60,50 Q55,60 50,50 T40,50 T30,50 T20,50 T10,50 T0,50 Z' fill='none' stroke='%23d5ebae' stroke-width='6'/%3E%3C/svg%3E") 20 repeat;
+            
+            box-shadow: inset 0 0 20px rgba(213, 235, 174, 0.2); 
+        }
+
+        /* Background */
+        #firstdivision {
+            background-image: url('background.webp');
+            background-size: cover; 
+            background-position: center;
+            height: auto; 
+            padding: 60px 20px;
+            text-align: center;
+            width: 100%;
+            box-sizing: border-box;
+            flex: 1;
+        }
+
+        /* Gaya Gambar Polaroid Comel */
+        .polaroid-icon {
+            width: 200px; 
+            height: auto; 
+            background-color: #f0f0f0; 
+            padding: 10px 10px 60px 10px; 
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+            transform: rotate(-3deg); 
+            border-radius: 0; 
+            border: none;    
+            margin-bottom: 30px;
+            display: inline-block;
+        }
+
+        
+        }
+
+        /* Mengatur susunan butang di dalam kotak nav-box */
+        .nav-links-container {
+            padding: 20px;
+            margin: 0;
+            text-align: center;
+        }
+
+        /* MENUKAR TEKS MENJADI BUTANG KAPSUL DI DALAM KOTAK */
+        .nav-links-container a {
+            text-decoration: none;
+            color: forestgreen;
+            font-weight: bold;
+            font-size: 16px;
+            background-color: rgba(255, 255, 255, 0.9); /* Latar belakang butang putih lembut */
+            padding: 10px 20px;
+            border: 2px solid #d5ebae; /* Border halus di setiap butang */
+            border-radius: 25px; /* Bentuk kapsul melengkung comel */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            transition: all 0.2s ease;
+            margin: 2px; /* Memberi jarak antara satu butang dengan butang lain */
+            display: inline-block;
+            font-style: normal; /* Supaya tulisan menu tegak & mudah dibaca */
+        }
+
+        /* Kesan bila mouse lalu (Hover) di butang */
+        .nav-links-container a:hover {
+            color: white;
+            background-color: forestgreen;
+            border-color: forestgreen;
+            transform: translateY(-2px); /* Butang naik sikit bila dicucuk mouse */
+        }
+
+        /* Footer di paling bawah sekali */
+        footer {
+            width: 100%;
+            padding: 20px 40px;
+            background-color: #ffffff;
+            border-top: 2px solid #d5ebae;
+            color: darkgreen;
+            font-size: 14px;
+            margin-top: auto; 
+            box-sizing: border-box;
+            
+            /* Guna flexbox untuk susun jam di kiri & copyright di kanan */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap; /* Bagus untuk paparan phone */
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 1. KITA DAH TAMBAH PEMBUNGKUS FRAME DI SINI -->
+    <div class="page-frame">
+
+        <!-- Kandungan Utama Website -->
+        <div id="firstdivision">
+
+
+            <!-- Gambar Polaroid -->
+            <img src="ira.jpg" class="polaroid-icon" alt="web icon">
+            
+            <!-- Tajuk Besar -->
+            <h1 style="font-size:90px; color:#496942; margin:10px;">Insyirah website</h1>
+            
+            <!-- Teks Aluan Senget -->
+            <p style="font-size:30px; color: darkgreen; margin-bottom: 40px;">
+                <em>Hi! Welcome to my website</em>
+            </p>
+            
+            <div class="nav-box">
+                <div class="nav-links-container">
+                    <a href="index.html">HOME</a>
+                    <a href="about me.html">ABOUT ME</a>
+                    <a href="experience.html">EXPERIENCE</a>
+                    <a href="gallery.html">MY GALLERY</a>
+                    <a href="contact details.html">CONTACT</a>
+                </div>
+            </div>
+        </div>
+
+         <!-- KOD BARU: TARIKH DI KIRI, COPYRIGHT DI KANAN (TANPA KOTAK) -->
+        <div style="width: 100%; max-width: 1000px; margin-top: 20px; margin-bottom: 30px; padding: 0 10px; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    
+         <!-- Jam di sebelah kiri -->
+        <div id="live-clock" style="color: darkgreen; font-family: font-style; font-weight: bold; font-size: 14px; letter-spacing: 0.5px;">
+            Loading Date & Time...
+        </div>
+    
+         <!-- Copyright di sebelah kanan -->
+        <p style="margin: 0; color: darkgreen; font-family: font-style; font-weight: bold; font-size: 14px;"> &copy; 2026 Insyirah website.</p>
+    
+    </div>
+
+    <!-- KEKALKAN SCRIPT DI BAWAH SEKALI SEBELUM TAG </body> -->
+    <script>
+      function updateClock() {
+         const now = new Date();
+         const options = { 
+               weekday: 'long', 
+               year: 'numeric', 
+               month: 'long', 
+               day: 'numeric',
+               hour: '2-digit',
+               minute: '2-digit',
+               second: '2-digit',
+               hour12: true 
+          };
+       document.getElementById('live-clock').innerText = now.toLocaleString('en-US', options);
+      }
+       updateClock();
+       setInterval(updateClock, 1000);
+   </script>
+
+</body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Gallery - Insyirah Website</title>
+    <link rel="shortcut icon" type="image/jpg" href="bunga.png" />
+
+    <style>
+        /* Gaya Utama Halaman - Latar belakang meliputi seluruh skrin */
+        body {
+            margin: 0;
+            font-family: font-style;
+            background-image: url('background.webp');
+            background-size: cover; 
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+            min-height: 100vh;
+        }
+
+        /* Latar Belakang Navigasi Atas */
+        .header-bg {
+            width: 100%;
+            text-align: center;
+            padding: 40px 20px 20px 20px;
+            box-sizing: border-box;
+        }
+
+        /* MENU NAVIGASI */
+        #menu {
+            text-align: center; 
+            margin-bottom: 20px;
+            box-sizing: border-box;
+            width: 100%;
+        }
+
+        #menu a {
+            color: forestgreen;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            background-color: rgba(255, 255, 255, 0.9); 
+            padding: 8px 16px;
+            border: 2px solid #d5ebae; 
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.2s ease;
+            margin: 0 5px;
+            display: inline-block;
+        }
+
+        #menu a:hover {
+            color: white;
+            background-color: forestgreen; 
+            border-color: forestgreen;     
+            transform: translateY(-3px);   
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* KOTAK KANDUNGAN UTAMA (MINIMALIST CONTAINER) */
+        .main-container {
+            background-color: rgba(255, 255, 255, 0.95); 
+            max-width: 1000px; 
+            width: 90%;
+            padding: 45px; 
+            border: 4px solid #d5ebae; 
+            border-radius: 20px; 
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+            box-sizing: border-box;
+            margin-bottom: 50px;
+            text-align: left;
+        }
+
+        .page-title {
+            color: forestgreen;
+            margin-top: 0;
+            margin-bottom: 5px;
+            font-size: 32px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .page-subtitle {
+            color: #666; 
+            text-align: center; 
+            margin-top: 0;
+            margin-bottom: 40px;
+            font-size: 14px;
+        }
+
+        /* ================= GAYA BARU: KOLAJPOLAROID BERSELERAK ================= */
+        .polaroid-collage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 30px;
+            padding: 20px 10px;
+            margin-top: 15px;
+        }
+
+        .polaroid-card {
+            background: #ffffff;
+            padding: 12px 12px 24px 12px;
+            border-radius: 2px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: inline-block;
+            box-sizing: border-box;
+        }
+
+        .polaroid-card img, .polaroid-card video {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border: 1px solid #eee;
+            display: block;
+        }
+
+        .polaroid-caption {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 13px;
+            font-weight: bold;
+            color: #444;
+            margin-top: 12px;
+            margin-bottom: 0;
+        }
+
+        /* Kesan Hover Polaroid */
+        .polaroid-card:hover {
+            transform: rotate(0deg) scale(1.05) !important;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.18);
+            z-index: 10;
+            position: relative;
+        }
+
+        /* STRUKTUR RESPONSIVE YOUTUBE */
+        .youtube-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .youtube-card {
+            background: white;
+            border: 2px solid #d5ebae;
+            padding: 12px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+            transition: transform 0.2s ease;
+        }
+
+        .youtube-card:hover {
+            transform: translateY(-3px);
+        }
+
+        /* Responsif untuk Skrin Kecil/Telefon */
+        @media (max-width: 768px) {
+            .main-container { padding: 25px; }
+            .youtube-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header-bg">
+        <div id="menu">
+            <a href="index.html">HOME</a>
+            <a href="about me.html">ABOUT ME</a>
+            <a href="experience.html">EXPERIENCE</a>
+            <a href="gallery.html" style="background-color: forestgreen; color: white; border-color: forestgreen;">MY GALLERY</a>
+            <a href="contact details.html">CONTACT</a>
+        </div>
+    </div>
+
+    <div class="main-container">
+        
+        <h1 class="page-title">MY GALLERY</h1>
+        <p class="page-subtitle">A collection of my favorite moments and cherished memories throughout my journey.📸✨</p>
+
+        <h2 style="font-size: 22px; color: forestgreen; margin: 0 0 5px 0; font-weight: 600;">✨ Collection of Precious Memories</h2>
+        
+        <div class="polaroid-collage-grid">
+            <div class="polaroid-card">
+                <img src="10.jpg" alt="Memory 1">
+                <p class="polaroid-caption">✨</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="family2.jpg" alt="Memory 2">
+                <p class="polaroid-caption">my family💖</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="friend1.jpg" alt="Memory 3">
+                <p class="polaroid-caption">🎓💗</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="friend2.jpg" alt="Memory 4">
+                <p class="polaroid-caption">🎓🌸</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="7.jpg" alt="Memory 4">
+                <p class="polaroid-caption">📸</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="family3.jpg" alt="Memory 4">
+                <p class="polaroid-caption">💗</p>
+            </div>
+            
+            <div class="polaroid-card">
+                <img src="family7.jpg" alt="Memory 1">
+                <p class="polaroid-caption"> my backbone💗</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="family6.jpg" alt="Memory 2">
+                <p class="polaroid-caption">with puteri cutie🫧</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="friend6.jpg" alt="Memory 3">
+                <p class="polaroid-caption">bestie🎀</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="friend10.jpg" alt="Memory 4">
+                <p class="polaroid-caption"> GiatMara🎓</p>
+            </div>
+
+            <div class="polaroid-card">
+                <img src="family4.jpg" alt="Memory 4">
+                <p class="polaroid-caption">girls💖</p>
+            </div>
+
+            <div class="polaroid-card">
+                <video width="100" controls>
+                <source src="myvideo.MOV" type="video/mp4">
+                </video>
+                <p class="polaroid-caption">💚</p>
+            </div>
+
+        </div>
+
+        <h2 style="font-size: 22px; color: forestgreen; margin: 45px 0 5px 0; font-weight: 600;">📺 My Favourite YouTube Show</h2>
+        <p style="color: #777; font-size: 13px; margin: 0 0 15px 0;">My favorite videos on YouTube...</p>
+
+        <div class="youtube-grid">
+            <div class="youtube-card">
+                <a href="https://youtu.be/m6CU1fqdcqc?si=QGBw6INH32wbdXEr" target="_blank">
+                    <img src="backpacker chef.png" alt="Watch video on YouTube" style="width: 100%; border-radius: 12px; display: block;">
+                </a>
+                <p style="margin: 8px 0 0 0; font-size: 13px; color: #555; font-weight: 500; text-align: center;">Click to watch on YouTube</p>
+            </div>
+
+            <div class="youtube-card">
+                <a href="https://youtu.be/jjVsEh5Nmq8?si=n4KzYIT9aCBZWcfq" target="_blank">
+                    <img src="chef and my fridge.png" alt="Watch video on YouTube" style="width: 100%; border-radius: 12px; display: block;">
+                </a>
+                <p style="margin: 8px 0 0 0; font-size: 13px; color: #555; font-weight: 500; text-align: center;">Click to watch on YouTube</p>
+            </div>
+        </div>
+
+        <h2 style="font-size: 22px; color: forestgreen; margin: 45px 0 5px 0; font-weight: 600;">🎵 My Current Playlist</h2>
+        <p style="color: #777; font-size: 13px; margin: 0 0 15px 0;">Favorite song that I often play...</p>
+
+        <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-top: 15px;">
+            <div style="background: linear-gradient(135deg, #ffffff, #f4f9eb); border: 1px solid #d5ebae; padding: 15px; border-radius: 15px; display: flex; align-items: center; gap: 15px; flex: 1; min-width: 280px; box-shadow: 0 4px 10px rgba(0,0,0,0.02);">
+                <div style="font-size: 28px; background: #eef7de; padding: 10px; border-radius: 12px; line-height: 1;">🎧</div>
+                <div style="flex-grow: 1;">
+                    <h4 style="margin: 0; color: #333; font-size: 14px; font-weight: 600;">BAHAGIA LAGI</h4>
+                    <p style="margin: 0 0 8px 0; color: #777; font-size: 12px;">Piche Kota</p>
+                    <audio src="Piche Kota - Bahagia Lagi.mp3" controls style="width: 100%; height: 28px;"></audio>
+                </div>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #ffffff, #f4f9eb); border: 1px solid #d5ebae; padding: 15px; border-radius: 15px; display: flex; align-items: center; gap: 15px; flex: 1; min-width: 280px; box-shadow: 0 4px 10px rgba(0,0,0,0.02);">
+                <div style="font-size: 28px; background: #eef7de; padding: 10px; border-radius: 12px; line-height: 1;">🎧</div>
+                <div style="flex-grow: 1;">
+                    <h4 style="margin: 0; color: #333; font-size: 14px; font-weight: 600;">DARARI</h4>
+                    <p style="margin: 0 0 8px 0; color: #777; font-size: 12px;">Treasure</p>
+                    <audio src="TREASURE (트레저) '다라리 (DARARI)' MV.mp3" controls style="width: 100%; height: 28px;"></audio>
+                </div>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #ffffff, #f4f9eb); border: 1px solid #d5ebae; padding: 15px; border-radius: 15px; display: flex; align-items: center; gap: 15px; flex: 1; min-width: 280px; box-shadow: 0 4px 10px rgba(0,0,0,0.02);">
+                <div style="font-size: 28px; background: #eef7de; padding: 10px; border-radius: 12px; line-height: 1;">🎧</div>
+                <div style="flex-grow: 1;">
+                    <h4 style="margin: 0; color: #333; font-size: 14px; font-weight: 600;">INTO THE SUN</h4>
+                    <p style="margin: 0 0 8px 0; color: #777; font-size: 12px;">BTS</p>
+                    <audio src="Into the Sun.mp3" controls style="width: 100%; height: 28px;"></audio>
+                </div>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #ffffff, #f4f9eb); border: 1px solid #d5ebae; padding: 15px; border-radius: 15px; display: flex; align-items: center; gap: 15px; flex: 1; min-width: 280px; box-shadow: 0 4px 10px rgba(0,0,0,0.02);">
+                <div style="font-size: 28px; background: #eef7de; padding: 10px; border-radius: 12px; line-height: 1;">🎧</div>
+                <div style="flex-grow: 1;">
+                    <h4 style="margin: 0; color: #333; font-size: 14px; font-weight: 600;">WALKING AWAY</h4>
+                    <p style="margin: 0 0 8px 0; color: #777; font-size: 12px;">Justin Bieber</p>
+                    <audio src="WALKING AWAY.mp3" controls style="width: 100%; height: 28px;"></audio>
+                </div>
+            </div>
+        </div>
+   
+    </div> <div style="width: 100%; max-width: 1000px; margin-top: 20px; margin-bottom: 30px; padding: 0 10px; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+        <div id="live-clock" style="color: darkgreen; font-weight: bold; font-size: 14px; letter-spacing: 0.5px;">
+            Loading Date & Time...
+        </div>
+        <p style="margin: 0px; color: darkgreen; font-weight: bold; font-size: 14px;">
+            &copy; 2026 Insyirah website.
+        </p>
+    </div>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const options = { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true 
+            };
+            document.getElementById('live-clock').innerText = now.toLocaleString('en-US', options);
+        }
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+</body>
+</html>
